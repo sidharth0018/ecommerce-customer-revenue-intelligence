@@ -1,0 +1,35 @@
+ecommerce-customer-revenue-intelligence/
+│
+├── data/
+│   ├── raw/
+│   └── cleaned/
+│
+├── python/
+│   ├── 01_data_cleaning.py
+│   ├── 02_eda.py
+│   └── 03_customer_segmentation.py
+│
+├── sql/
+│   ├── 01_database_setup.sql
+│   ├── 02_revenue_analysis.sql
+│   ├── 03_customer_analysis.sql
+│   ├── 04_product_analysis.sql
+│   └── 05_retention_analysis.sql
+│
+├── powerbi/
+│   └── Ecommerce_Customer_Revenue_Intelligence.pbix
+│
+├── screenshots/
+│   ├── executive_overview.png
+│   ├── customer_intelligence.png
+│   ├── product_profitability.png
+│   └── operations.png
+│
+├── reports/
+│   ├── business_insights.md
+│   └── data_dictionary.md
+│
+├── requirements.txt
+├── .gitignore
+├── LICENSE
+└── README.md
